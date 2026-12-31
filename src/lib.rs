@@ -5,8 +5,9 @@
 //! approximations with exact error bounds, and Stern-Brocot paths.
 //!
 //! * `#![no_std]`, **zero external dependencies**, `#![forbid(unsafe_code)]`.
-//! * Every number is an exact `i128`/`i128` rational; no floating point is
-//!   used in the library.
+//! * Every number is an exact `i128`/`i128` rational; the core arithmetic
+//!   uses no floating point. (`dyadic::f64_to_rational` and
+//!   `Rational::to_f64` convert at the boundary; see below.)
 //! * Failures are typed ([`CfError`]). Nothing wraps silently: an operation
 //!   that would overflow returns an error instead of a wrong value.
 //! * No allocation in any core path: iterators are lazy and fixed-size

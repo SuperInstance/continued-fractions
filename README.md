@@ -5,9 +5,12 @@ expansions, convergents, semiconvergents, provably best rational
 approximation with exact error bounds, and Stern-Brocot paths.**
 0-dependency, `#![no_std]`, `#![forbid(unsafe_code)]`.
 
-Every number is an exact `i128`/`i128` rational; there is no floating point
-anywhere in the library. Failures are typed: an operation that would overflow
-returns `CfError::Overflow` instead of a wrapped value.
+Every number is an exact `i128`/`i128` rational; the core arithmetic
+uses no floating point. Two conversion helpers do take or return `f64`:
+`dyadic::f64_to_rational` reads the exact value behind a stored double, and
+`Rational::to_f64` returns the nearest double to a rational. Failures are
+typed: an operation that would overflow returns `CfError::Overflow` instead
+of a wrapped value.
 
 ```toml
 [dependencies]
