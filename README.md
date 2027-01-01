@@ -5,12 +5,9 @@ expansions, convergents, semiconvergents, provably best rational
 approximation with exact error bounds, and Stern-Brocot paths.**
 0-dependency, `#![no_std]`, `#![forbid(unsafe_code)]`.
 
-Every number is an exact `i128`/`i128` rational; the core arithmetic
-uses no floating point. Two conversion helpers do take or return `f64`:
-`dyadic::f64_to_rational` reads the exact value behind a stored double, and
-`Rational::to_f64` returns the nearest double to a rational. Failures are
-typed: an operation that would overflow returns `CfError::Overflow` instead
-of a wrapped value.
+Every number is an exact `i128`/`i128` rational; there is no floating point
+anywhere in the library. Failures are typed: an operation that would overflow
+returns `CfError::Overflow` instead of a wrapped value.
 
 ```toml
 [dependencies]
@@ -113,7 +110,8 @@ that need a buffer (digit window, path bytes) take a caller-provided one.
   It is not a decimal parser and it does not do arbitrary-precision
   arithmetic beyond `i128`.
 - The crates.io name `continued-fractions` was free (HTTP 404) when this
-  crate was built. [measured: crates.io API, 2026-12-30]
+  crate was built. [measured: crates.io API, 2026-12-30] The crate was
+  subsequently published on crates.io.
 
 ## Validation
 
@@ -143,3 +141,9 @@ See `RESULTS.md` for the full ledger.
 [proved] definitional/exhaustive · [measured] logged output · [design] chosen
 construction · [inferred] reasoned from facts · [unverified] not confirmed
 here. See `RESULTS.md` for the evidence ledger and every discrepancy.
+
+## License
+
+MIT OR Apache-2.0 — see [`LICENSE-MIT`](LICENSE-MIT) and
+[`LICENSE-APACHE`](LICENSE-APACHE). Copyright (c) 2026 Casey DiGennaro /
+SuperInstance.

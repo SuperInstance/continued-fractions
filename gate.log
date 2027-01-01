@@ -1,0 +1,169 @@
+ROOTGATE continued-fractions msrv=1.70.0 feat=none src=/home/proart/tmp/wt-grok5-prose/.research-cache/rnd/prose/continued-fractions
+--- prereg sidecars
+--- prereg md hashes
+=== stable_test
+   Compiling continued-fractions v0.1.2 (/home/proart/tmp/rootgate/continued-fractions)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.47s
+     Running unittests src/lib.rs (target/debug/deps/continued_fractions-0020774674371cc5)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/caveat.rs (target/debug/deps/caveat-4a1f2ca0375ba6a5)
+
+running 1 test
+test first_kind_optimum_differs_from_the_convergent_selection ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.78s
+
+     Running tests/crosscheck.rs (target/debug/deps/crosscheck-d5e880179b5ec10c)
+
+running 6 tests
+test stern_brocot_paths_match_reference_descent ... ok
+test mediant_ladder_finds_the_target ... ok
+test best_approximation_matches_fully_exhaustive_brute_force ... ok
+test convergent_error_bound_is_strict ... ok
+test best_approximation_matches_brute_force_over_full_box ... ok
+test convergent_is_best_approximation_of_second_kind ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.12s
+
+     Running tests/golden.rs (target/debug/deps/golden-0e2a0092e951c43d)
+
+running 8 tests
+test double_one_tenth_is_its_dyadic_value ... ok
+test best_approximation_goldens ... ok
+test pi_continued_fraction_prefix ... ok
+test readme_quickstart_holds ... ok
+test double_pi_is_its_dyadic_value ... ok
+test stern_brocot_path_goldens ... ok
+test sqrt_two_continued_fraction_prefix ... ok
+test e_continued_fraction_prefix ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/property.rs (target/debug/deps/property-71119b61cb4a5cd6)
+
+running 6 tests
+test canonical_expansion_is_canonical_and_unique ... ok
+test stern_brocot_paths_round_trip ... ok
+test convergents_alternate_around_x_and_shrink ... ok
+test convergent_bound_law_holds ... ok
+test semiconvergents_sit_between_their_convergents ... ok
+test best_approximation_is_optimal_on_random_boxes ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.80s
+
+   Doc-tests continued_fractions
+
+running 18 tests
+test src/cf.rs - cf (line 25) ... ok
+test src/stern_brocot.rs - stern_brocot::write_path_runs (line 56) ... ok
+test src/stern_brocot.rs - stern_brocot (line 24) ... ok
+test src/dyadic.rs - dyadic::f64_to_rational (line 46) ... ok
+test src/rational.rs - rational::Rational::new (line 59) ... ok
+test src/stern_brocot.rs - stern_brocot::from_path (line 169) ... ok
+test src/approx.rs - approx::convergent_error (line 277) ... ok
+test src/stern_brocot.rs - stern_brocot::path_len (line 112) ... ok
+test src/approx.rs - approx::best_approximation (line 210) ... ok
+test src/rational.rs - rational::Rational (line 38) ... ok
+test src/cf.rs - cf::Rational::cf (line 41) ... ok
+test src/stern_brocot.rs - stern_brocot::path_to_bytes (line 135) ... ok
+test src/cf.rs - cf::Rational::semiconvergents (line 69) ... ok
+test src/stern_brocot.rs - stern_brocot::walk_from_root (line 243) ... ok
+test src/stern_brocot.rs - stern_brocot::walk (line 210) ... ok
+test src/lib.rs - (line 28) ... ok
+test src/cf.rs - cf::Rational::convergents (line 55) ... ok
+test src/dyadic.rs - dyadic (line 9) ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 7.46s
+
+stable_test_EXIT=0
+=== msrv_test
+warning: unused manifest key: package.autolib
+   Compiling continued-fractions v0.1.2 (/home/proart/tmp/rootgate/continued-fractions)
+    Finished test [unoptimized + debuginfo] target(s) in 14.05s
+     Running unittests src/lib.rs (target/debug/deps/continued_fractions-dba64a19cc951355)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/caveat.rs (target/debug/deps/caveat-fc05b3dda5a59474)
+
+running 1 test
+test first_kind_optimum_differs_from_the_convergent_selection ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.38s
+
+     Running tests/crosscheck.rs (target/debug/deps/crosscheck-7779ebb21a389f28)
+
+running 6 tests
+test best_approximation_matches_fully_exhaustive_brute_force ... ok
+test stern_brocot_paths_match_reference_descent ... ok
+test mediant_ladder_finds_the_target ... ok
+test convergent_error_bound_is_strict ... ok
+test best_approximation_matches_brute_force_over_full_box ... ok
+test convergent_is_best_approximation_of_second_kind ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 6.37s
+
+     Running tests/golden.rs (target/debug/deps/golden-0ec79d4aee36e05f)
+
+running 8 tests
+test best_approximation_goldens ... ok
+test double_one_tenth_is_its_dyadic_value ... ok
+test double_pi_is_its_dyadic_value ... ok
+test pi_continued_fraction_prefix ... ok
+test readme_quickstart_holds ... ok
+test e_continued_fraction_prefix ... ok
+test sqrt_two_continued_fraction_prefix ... ok
+test stern_brocot_path_goldens ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/property.rs (target/debug/deps/property-e9a93b77162f0495)
+
+running 6 tests
+test convergents_alternate_around_x_and_shrink ... ok
+test stern_brocot_paths_round_trip ... ok
+test convergent_bound_law_holds ... ok
+test canonical_expansion_is_canonical_and_unique ... ok
+test semiconvergents_sit_between_their_convergents ... ok
+test best_approximation_is_optimal_on_random_boxes ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.15s
+
+   Doc-tests continued_fractions
+
+running 18 tests
+test src/stern_brocot.rs - stern_brocot (line 24) ... ok
+test src/stern_brocot.rs - stern_brocot::path_to_bytes (line 135) ... ok
+test src/dyadic.rs - dyadic::f64_to_rational (line 46) ... ok
+test src/cf.rs - cf (line 25) ... ok
+test src/rational.rs - rational::Rational (line 38) ... ok
+test src/approx.rs - approx::convergent_error (line 277) ... ok
+test src/approx.rs - approx::best_approximation (line 210) ... ok
+test src/stern_brocot.rs - stern_brocot::path_len (line 112) ... ok
+test src/cf.rs - cf::Rational::cf (line 41) ... ok
+test src/cf.rs - cf::Rational::convergents (line 55) ... ok
+test src/stern_brocot.rs - stern_brocot::walk (line 210) ... ok
+test src/lib.rs - (line 28) ... ok
+test src/stern_brocot.rs - stern_brocot::write_path_runs (line 56) ... ok
+test src/stern_brocot.rs - stern_brocot::walk_from_root (line 243) ... ok
+test src/cf.rs - cf::Rational::semiconvergents (line 69) ... ok
+test src/dyadic.rs - dyadic (line 9) ... ok
+test src/rational.rs - rational::Rational::new (line 59) ... ok
+test src/stern_brocot.rs - stern_brocot::from_path (line 169) ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.84s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking continued-fractions v0.1.2 (/home/proart/tmp/rootgate/continued-fractions)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.28s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY continued-fractions feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0

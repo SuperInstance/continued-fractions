@@ -53,7 +53,7 @@ over (§3).
 | `cargo fmt --check` | clean | [measured] |
 | `RUSTDOCFLAGS='-D warnings' cargo doc --no-deps` | clean | [measured] |
 | `cargo package` | clean | [measured] |
-| crates.io `continued-fractions` | HTTP 404 (name free at build time); not published | [measured] |
+| crates.io `continued-fractions` | HTTP 404 (name free at build time, 2026-12-30); subsequently published on crates.io (max 0.1.1 at this prose correction) | [measured] |
 
 Cross-check design: the brute-force references in `tests/common/mod.rs` are
 written from scratch (own Euclidean expansion, own Stern-Brocot descent, own
@@ -143,4 +143,5 @@ violations. [measured]
 - **No decimals, no parsing, no arbitrary-precision arithmetic.** This crate
   is the continued-fraction kernel, not a number-format library. [design]
 - The name `continued-fractions` was free on crates.io (HTTP 404) on
-  2026-12-30; it is not published. [measured]
+  2026-12-30. [measured] The crate was subsequently published; crates.io
+  max version at this prose correction is 0.1.1. [verified-by-fetch]

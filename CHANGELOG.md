@@ -4,6 +4,15 @@ All notable changes to this crate are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the crate uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.2] - 2027-01-01
+
+### Changed
+
+- RESULTS.md: the build-time crates.io HTTP 404 measurement stays, qualified
+  as history. The present-tense "not published" claims are corrected: the
+  crate was subsequently published on crates.io. No code change.
+- README: adds a License section. The historical HTTP 404 measurement stays.
+
 ## [0.1.0] - 2026-12-30
 
 ### Added
